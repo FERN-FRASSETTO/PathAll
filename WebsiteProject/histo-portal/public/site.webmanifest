@@ -1,0 +1,16 @@
+{
+  "name": "Histo Portal",
+  "short_name": "HistoPortal",
+  "description": "A web application focused on histology, embryology, and pathology for students and professionals.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4A90E2",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
